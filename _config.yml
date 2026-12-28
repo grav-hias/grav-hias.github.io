@@ -4,7 +4,7 @@
 # Option B: any repo name, e.g. "gravity"  -> https://ORG.github.io/gravity
 #   -> baseurl: "/gravity"
 # Option C: custom domain (e.g. gravity.hias.ac.cn) -> url: "https://gravity.hias.ac.cn", baseurl: ""
-url: "https://gravity-hias.github.io"
+url: "https://grav-hias.github.io"
 baseurl: ""
 
 title: "Gravitation and Cosmology Group"
