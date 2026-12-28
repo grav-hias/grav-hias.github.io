@@ -1,0 +1,10 @@
+---
+layout: default
+title: "Members"
+---
+<main class="members">
+{% include members_section.html heading="Group Lead" people=site.data.members.lead %}
+{% include members_section.html heading="Postdoctoral Researchers" people=site.data.members.postdocs %}
+{% include members_section.html heading="PhD Students" people=site.data.members.phd %}
+{% include members_section.html heading="Master Students" people=site.data.members.masters %}
+</main>

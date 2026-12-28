@@ -1,0 +1,35 @@
+# One block per person. Order here = order on the page.
+# Required: name, role.  Optional: email, interests, photo (file in assets/members/), links (label + url).
+lead:
+  - name: Anna A. Tokareva
+    role: Group Lead
+    links:
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/1273707"}
+
+postdocs:
+  - name: Tucker Manton
+    role: Postdoctoral Researcher
+    links:
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/1726195"}
+  - name: Gabriel Arenas-Henriquez
+    role: Postdoctoral Researcher
+    links:
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/1633528"}
+  - name: Giorgio Di Russo
+    role: Postdoctoral Researcher
+    links:
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/3069094"}
+  - name: Pulkit S. Ghoderao
+    role: Postdoctoral Researcher
+    links:
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/2529319"}
+
+phd:
+  - name: Yongjun Xu
+    role: PhD Student
+
+masters:
+  - name: Jiaxin Chen
+    role: Master Student
+  - name: Ziyue Zhu
+    role: Master Student

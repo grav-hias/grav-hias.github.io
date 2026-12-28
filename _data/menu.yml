@@ -1,0 +1,6 @@
+- {label: Home,      url: /index.html}
+- {label: Research,  url: /research.html}
+- {label: Members,   url: /members.html}
+- {label: Hangzhou,  url: /hangzhou.html}
+- {label: Reach out, url: /reach-out.html}
+- {label: Join us,   url: /join-us.html}

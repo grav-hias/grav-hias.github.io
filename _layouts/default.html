@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.url == '/index.html' %}{{ site.title }}{% else %}{{ page.title }} – {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"><script src="{{ '/assets/scroll.js' | relative_url }}"></script><script src="{{ '/assets/research.js' | relative_url }}" defer></script></head><body>
+<nav>{% for m in site.data.menu %}<a data-scroll{% if page.url == m.url %} class="active"{% endif %} href="{{ m.url | relative_url }}">{{ m.label }}</a>{% endfor %}</nav>
+<header class="banner">
+ <img src="{{ '/assets/lattice.svg' | relative_url }}" alt="">
+ <h1>{{ page.banner_title | default: page.title }}</h1>
+</header>
+<div class="content">
+{{ content }}
+</div>
+<footer><img src="{{ '/assets/landscape.jpg' | relative_url }}" alt=""><p class="disc">Disclaimer: This is a personalised group website and does not necessarily reflect the views of HIAS or UCAS.</p><p>© {{ site.time | date: "%Y" }} Gravitation and Cosmology Group. All rights reserved.</p></footer>
+</body></html>

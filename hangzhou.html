@@ -1,0 +1,11 @@
+---
+layout: default
+title: "Hangzhou"
+---
+<main class="page">
+<p>Nestled among hills and lakes, the city of Hangzhou is a combination of natural beauty and technological innovation. It is home to the iconic West Lake (<em>Xi Hu</em>) as well as the headquarters of major tech companies such as Alibaba and DeepSeek.</p>
+<p>Here are a few photos of the city submitted by group members:</p>
+</main>
+<div class="gallery">
+{% for p in site.data.hangzhou_photos.photos %}<figure class="frame"><div class="mat"><img src="{{ site.baseurl }}/assets/hangzhou/{{ p.file }}" alt="{{ p.alt | default: 'Photo of Hangzhou' }}" onerror="this.style.display='none'"><span class="ph">Photo {{ forloop.index }}<br><small>assets/hangzhou/{{ p.file }}</small></span></div><figcaption><span>Photo: {{ p.credit | default: 'Group member' }}</span></figcaption></figure>
+{% endfor %}</div>

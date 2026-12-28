@@ -1,0 +1,14 @@
+# ---- Site address -------------------------------------------------------
+# Current setting: organisation "gravity-hias", repo "gravity-hias.github.io"
+#   -> https://gravity-hias.github.io      url as below, baseurl: ""
+# Option B: any repo name, e.g. "gravity"  -> https://ORG.github.io/gravity
+#   -> baseurl: "/gravity"
+# Option C: custom domain (e.g. gravity.hias.ac.cn) -> url: "https://gravity.hias.ac.cn", baseurl: ""
+url: "https://gravity-hias.github.io"
+baseurl: ""
+
+title: "Gravitation and Cosmology Group"
+description: "Gravitation and Cosmology Group, Hangzhou Institute for Advanced Study, UCAS"
+lang: en
+
+exclude: [Gemfile, Gemfile.lock, README.md, vendor, node_modules]

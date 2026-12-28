@@ -1,0 +1,12 @@
+# Upload images to assets/hangzhou/ and list them here. Add or remove blocks freely.
+# Photos are cropped to 4:3 automatically (about 1600 px wide, under 500 KB is ideal).
+photos:
+  - file: photo1.jpg
+    credit: Group member
+    alt: Hangzhou photo 1
+  - file: photo2.jpg
+    credit: Group member
+    alt: Hangzhou photo 2
+  - file: photo3.jpg
+    credit: Group member
+    alt: Hangzhou photo 3
