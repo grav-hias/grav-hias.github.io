@@ -1,6 +1,6 @@
 # ---- Site address -------------------------------------------------------
-# Current setting: organisation "gravity-hias", repo "gravity-hias.github.io"
-#   -> https://gravity-hias.github.io      url as below, baseurl: ""
+# Current setting: organisation "grav-hias", repo "grav-hias.github.io"
+#   -> https://grav-hias.github.io      url as below, baseurl: ""
 # Option B: any repo name, e.g. "gravity"  -> https://ORG.github.io/gravity
 #   -> baseurl: "/gravity"
 # Option C: custom domain (e.g. gravity.hias.ac.cn) -> url: "https://gravity.hias.ac.cn", baseurl: ""
