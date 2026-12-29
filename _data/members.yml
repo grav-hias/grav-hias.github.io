@@ -7,10 +7,10 @@ lead:
       - {label: INSPIRE, url: "https://inspirehep.net/authors/1273707"}
 
 postdocs:
-  - name: Tucker Manton
+  - name: Jian Wang
     role: Postdoctoral Researcher
     links:
-      - {label: INSPIRE, url: "https://inspirehep.net/authors/1726195"}
+      - {label: INSPIRE, url: "https://inspirehep.net/authors/1746560"}
   - name: Gabriel Arenas-Henriquez
     role: Postdoctoral Researcher
     links:
@@ -33,3 +33,8 @@ masters:
     role: Master Student
   - name: Ziyue Zhu
     role: Master Student
+  - name: Limin Zeng
+    role: Master Student
+  - name: Jiayu Liang
+    role: Master Student
+    
